@@ -1,0 +1,18 @@
+
+{
+  "id": "./",
+  "name": "Photo Assistant",
+  "short_name": "Photo Assistant",
+  "description": "Asistente de captura, simulador y guía fotográfica offline.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#151517",
+  "background_color": "#151517",
+  "icons": [
+    { "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

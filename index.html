@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151517">
+  <meta name="description" content="Asistente de captura y herramientas fotográficas para usar sin conexión.">
+  <title>Photo Assistant</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icons/app.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icons/apple.png">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <header class="top">
+    <div class="top-inner">
+      <a href="#asistente" class="brand"><img src="./assets/icons/app.svg" alt="" width="38" height="38"> Photo<span>Assistant</span></a>
+      <div class="top-actions">
+        <button class="icon-button" id="favorites" type="button" aria-label="Presets y favoritos" title="Presets y favoritos"></button>
+        <button class="icon-button" id="settings" type="button" aria-label="Ajustes" title="Ajustes"></button>
+      </div>
+    </div>
+  </header>
+  <main class="layout" id="main" tabindex="-1"></main>
+  <nav class="dock" aria-label="Navegación principal"><div id="nav"></div></nav>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-content"></div></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <div class="update" id="update" hidden><span>Hay una versión nueva disponible.</span><button type="button" id="refresh">Actualizar</button></div>
+  <noscript>Activá JavaScript para usar Photo Assistant.</noscript>
+</body>
+</html>
